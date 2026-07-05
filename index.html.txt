@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Le Guide Ultime de ChatGPT pour les Plombiers Français</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+IA Artisan Pro
+</div>
+
+<nav>
+
+<a href="#guide">Le Guide</a>
+
+<a href="#avantages">Avantages</a>
+
+<a href="#faq">FAQ</a>
+
+<a class="btn-nav" href="https://1tpe.com/YOUR-LINK">
+Acheter
+</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="left">
+
+<h1>
+
+Le Guide Ultime de ChatGPT pour les Plombiers Français
+
+</h1>
+
+<p>
+
+Découvrez plus de 100 prompts professionnels pour gagner du temps, trouver plus de clients et développer votre entreprise grâce à ChatGPT.
+
+</p>
+
+<div class="buttons">
+
+<a class="btn-orange"
+
+href="https://1tpe.com/YOUR-LINK">
+
+Acheter Maintenant
+
+</a>
+
+<a class="btn-white"
+
+href="https://drive.google.com/uc?export=download&id=13ncZtl1j8-CTSm1tEGawM2Tz00m2PSoa">
+
+Télécharger le PDF
+
+</a>
+
+</div>
+
+<div class="badges">
+
+<span>✔ Plus de 100 pages</span>
+
+<span>✔ 100 Prompts</span>
+
+<span>✔ Téléchargement immédiat</span>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<img src="cover.jpg" alt="Guide ChatGPT Plombiers">
+
+</div>
+
+</section>
+
+<section id="guide" class="section">
+
+<h2>
+
+Pourquoi ce guide ?
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Gagnez du Temps</h3>
+
+<p>
+
+Rédigez vos devis et emails en quelques secondes.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Trouvez Plus de Clients</h3>
+
+<p>
+
+Utilisez ChatGPT pour attirer davantage de clients.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Automatisez Votre Travail</h3>
+
+<p>
+
+Réponses, publications Facebook, Google Business et bien plus.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="avantages" class="section dark">
+
+<h2>
+
+Ce que vous allez obtenir
+
+</h2>
+
+<ul>
+
+<li>✅ Plus de 100 pages</li>
+
+<li>✅ 100 Prompts prêts à copier-coller</li>
+
+<li>✅ Exemples concrets</li>
+
+<li>✅ Aucune compétence technique</li>
+
+<li>✅ Utilisable immédiatement</li>
+
+</ul>
+
+</section>
+
+<section class="cta">
+
+<h2>
+
+Prêt à développer votre entreprise ?
+
+</h2>
+
+<p>
+
+Téléchargez immédiatement votre guide.
+
+</p>
+
+<a class="btn-orange"
+
+href="https://1tpe.com/YOUR-LINK">
+
+Je veux le Guide
+
+</a>
+
+</section>
+
+<section id="faq" class="section">
+
+<h2>
+
+FAQ
+
+</h2>
+
+<div class="faq">
+
+<h3>
+
+Le guide convient-il aux débutants ?
+
+</h3>
+
+<p>
+
+Oui, il a été conçu pour tous les plombiers, même sans expérience avec l'intelligence artificielle.
+
+</p>
+
+<h3>
+
+Quand vais-je recevoir le guide ?
+
+</h3>
+
+<p>
+
+Immédiatement après votre achat.
+
+</p>
+
+<h3>
+
+Sous quel format ?
+
+</h3>
+
+<p>
+
+PDF haute qualité.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 IA Artisan Pro
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
